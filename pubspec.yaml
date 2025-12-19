@@ -1,0 +1,41 @@
+name: devcore_native
+description: DevCORE Native App
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.2
+  dio: ^5.3.3
+  google_fonts: ^6.1.0
+  font_awesome_flutter: ^10.6.0
+  flutter_markdown: ^0.6.18+1
+  shared_preferences: ^2.2.2
+  intl: ^0.18.1
+  flutter_animate: ^4.2.0+1
+  google_mobile_ads: ^5.0.0
+  confetti: ^0.7.0
+  image_picker: ^1.0.4
+  file_picker: ^6.1.1
+  
+  # AUDIO & NOTIFIKASI
+  audioplayers: ^6.0.0
+  flutter_local_notifications: ^17.0.0
+  timezone: ^0.9.2
+  
+  # FIREBASE
+  firebase_core: ^2.24.2
+  firebase_messaging: ^14.7.9
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+  change_app_package_name: ^1.1.0
+
+flutter:
+  uses-material-design: true

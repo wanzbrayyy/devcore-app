@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "949455758902",
+    "project_id": "devcore-b740a",
+    "storage_bucket": "devcore-b740a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:949455758902:android:ae6093ac791810cabf9a97",
+        "android_client_info": {
+          "package_name": "com.devcore.com"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBoFy-Np-pYrmUU8wHFutkkYnVNXPZ4dlw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
